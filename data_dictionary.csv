@@ -1,0 +1,1115 @@
+﻿file,column,definition,unit
+data/annual_demand_shares_by_voltage.csv,group,Demand classification,category
+data/annual_demand_shares_by_voltage.csv,item,Customer segment or voltage class,category
+data/annual_demand_shares_by_voltage.csv,pct,Demand share,percent
+data/annual_model_energy_at_fixed_capacity.csv,grid,Isolated electricity system,category
+data/annual_model_energy_at_fixed_capacity.csv,ssp,Japanese shared socioeconomic pathway,category
+data/annual_model_energy_at_fixed_capacity.csv,year,Projection year or calendar year of irradiation month,year
+data/annual_model_energy_at_fixed_capacity.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+data/annual_model_energy_at_fixed_capacity.csv,generation_MWh,PV generation before curtailment,MWh
+data/annual_model_energy_at_fixed_capacity.csv,delivered_MWh,PV delivered to demand,MWh
+data/annual_pv_yield_by_municipality_and_roof_form.csv,jcode,Five-digit Japanese municipality code,code
+data/annual_pv_yield_by_municipality_and_roof_form.csv,roof_form,"F flat, G gable, H hip, C complex",category
+data/annual_pv_yield_by_municipality_and_roof_form.csv,scenario,Yield configuration,category
+data/annual_pv_yield_by_municipality_and_roof_form.csv,tilt_deg,Module inclination,degrees
+data/annual_pv_yield_by_municipality_and_roof_form.csv,azimuth_yield_factor,Roof orientation adjustment,fraction
+data/annual_pv_yield_by_municipality_and_roof_form.csv,annual_yield_pr0845_kwh_per_kw,Annual specific PV yield at a performance ratio of 0.845,kWh/kW
+data/figure5_inset_chart_percentages.csv,window,Local study area A or B,category
+data/figure5_inset_chart_percentages.csv,group_1_pct,Rounded chart share for deployment group 1 in the inset,percent
+data/figure5_inset_chart_percentages.csv,group_2_pct,Rounded chart share for deployment group 2 in the inset,percent
+data/figure5_inset_chart_percentages.csv,group_3_pct,Rounded chart share for deployment group 3 in the inset,percent
+data/figure5_inset_chart_percentages.csv,group_4_pct,Rounded chart share for deployment group 4 in the inset,percent
+data/figure5_inset_projected_bounds.csv,window,Local study area A or B,category
+data/figure5_inset_projected_bounds.csv,xmin,Western view limit in EPSG 6683,m
+data/figure5_inset_projected_bounds.csv,xmax,Eastern view limit in EPSG 6683,m
+data/figure5_inset_projected_bounds.csv,ymin,Southern view limit in EPSG 6683,m
+data/figure5_inset_projected_bounds.csv,ymax,Northern view limit in EPSG 6683,m
+data/fitted_floors_and_event_overlap.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+data/fitted_floors_and_event_overlap.csv,floor_MW,Minimum generation on the main grid,MW
+data/fitted_floors_and_event_overlap.csv,island_existing_MWh,Main grid existing PV before curtailment,MWh
+data/fitted_floors_and_event_overlap.csv,simulated_intervals,Simulated positive curtailment intervals,intervals
+data/fitted_floors_and_event_overlap.csv,observed_intervals,Recorded positive curtailment intervals,intervals
+data/fitted_floors_and_event_overlap.csv,common_intervals,Intervals with both recorded and simulated curtailment,intervals
+data/fitted_floors_and_event_overlap.csv,observed_days,Observed curtailment days,days
+data/fitted_floors_and_event_overlap.csv,common_days,Days with observed and simulated curtailment,days
+data/fitted_minimum_generation_by_year.csv,fy,Fiscal year starting in April,year
+data/fitted_minimum_generation_by_year.csv,peak_fraction,Fitted regional minimum relative to the regional peak in the same fiscal year,fraction
+data/fitted_minimum_generation_by_year.csv,floor_MW,Minimum generation on the main grid,MW
+data/hosting_and_additional_capacity_with_existing_pv.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+data/hosting_and_additional_capacity_with_existing_pv.csv,floor_MW,Minimum generation on the main grid,MW
+data/hosting_and_additional_capacity_with_existing_pv.csv,k,Storage energy per installed PV power,kWh/kW
+data/hosting_and_additional_capacity_with_existing_pv.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+data/hosting_and_additional_capacity_with_existing_pv.csv,additional_MW,Capacity that can be added with existing PV in place,MW
+data/hosting_and_additional_capacity_with_existing_pv.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+data/hosting_capacity_okinawa_island.csv,limit,Maximum annual curtailed share,fraction
+data/hosting_capacity_okinawa_island.csv,floor_MW,Minimum generation on the main grid,MW
+data/hosting_capacity_okinawa_island.csv,k,Storage energy per installed PV power,kWh/kW
+data/hosting_capacity_okinawa_island.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+data/hosting_capacity_okinawa_island.csv,spill,Curtailed share at hosting capacity,fraction
+data/hosting_capacity_okinawa_island.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+data/island_cumulative_capacity_curve_blocks.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+data/island_cumulative_capacity_curve_blocks.csv,buildings,Aggregate count,buildings
+data/island_cumulative_capacity_curve_blocks.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+data/island_pv_capacity_by_building_type_and_group.csv,type_name,Functional building class,category
+data/island_pv_capacity_by_building_type_and_group.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+data/island_pv_capacity_by_building_type_and_group.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+data/island_rooftop_groups_and_land_review.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+data/island_rooftop_groups_and_land_review.csv,min_kW,Rounded lower group bound. Zero denotes less than 0.1,kW
+data/island_rooftop_groups_and_land_review.csv,max_kW,Rounded upper group bound,kW
+data/island_rooftop_groups_and_land_review.csv,military_count,Centroids inside the military land union,buildings
+data/island_rooftop_groups_and_land_review.csv,military_MW,Capacity on military land,MW
+data/island_rooftop_groups_and_land_review.csv,unseen_count,Retained outlines without a building visible in imagery,buildings
+data/island_rooftop_groups_and_land_review.csv,unseen_MW,Capacity on outlines retained for image sensitivity,MW
+data/island_rooftop_groups_and_land_review.csv,buildings,Aggregate count,buildings
+data/island_rooftop_groups_and_land_review.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+data/jma_station_irradiation_and_normals.csv,station,Ground observation site,category
+data/jma_station_irradiation_and_normals.csv,observed_kWh_m2,Observed FY2025 irradiation,kWh/m2/year
+data/jma_station_irradiation_and_normals.csv,normal_kWh_m2,Annual irradiation normal for 1991-2020,kWh/m2/year
+data/jma_station_irradiation_and_normals.csv,station_number,JMA station code,text
+data/jma_station_irradiation_and_normals.csv,station_latitude,Latitude of observing station north of equator,degrees
+data/jma_station_irradiation_and_normals.csv,station_longitude,Station longitude east of Greenwich,degrees
+data/map_extents_and_image_dimensions.csv,figure,Manuscript figure,code
+data/map_extents_and_image_dimensions.csv,panel,Map panel identifier,category
+data/map_extents_and_image_dimensions.csv,xmin,Western view limit in EPSG 6683,m
+data/map_extents_and_image_dimensions.csv,xmax,Eastern view limit in EPSG 6683,m
+data/map_extents_and_image_dimensions.csv,ymin,Southern view limit in EPSG 6683,m
+data/map_extents_and_image_dimensions.csv,ymax,Northern view limit in EPSG 6683,m
+data/map_extents_and_image_dimensions.csv,width_px,Original map width,pixels
+data/map_extents_and_image_dimensions.csv,height_px,Original map height,pixels
+data/meti_statistical_workbook_rows.csv,jcode,Five-digit Japanese municipality code,code
+data/meti_statistical_workbook_rows.csv,demand_row,"Demand sheet row, column F",code
+data/meti_statistical_workbook_rows.csv,feed_row,"Reverse flow sheet row, column I",code
+data/monthly_demand_shares_by_voltage.csv,month,Calendar month or year-month,month
+data/monthly_demand_shares_by_voltage.csv,extra_high_pct,Extra-high-voltage share,percent
+data/monthly_demand_shares_by_voltage.csv,high_pct,High-voltage share,percent
+data/monthly_demand_shares_by_voltage.csv,low_pct,Low-voltage share,percent
+data/municipal_capacity_by_hosting_group.csv,jcode,Five-digit Japanese municipality code,code
+data/municipal_capacity_by_hosting_group.csv,group_1_MW,Municipal capacity in deployment group 1,MW
+data/municipal_capacity_by_hosting_group.csv,group_2_MW,Municipal capacity in deployment group 2,MW
+data/municipal_capacity_by_hosting_group.csv,group_3_MW,Municipal capacity in deployment group 3,MW
+data/municipal_capacity_by_hosting_group.csv,group_4_MW,Municipal capacity in deployment group 4,MW
+data/municipal_card_capacity_histograms.csv,jcode,Five-digit Japanese municipality code,code
+data/municipal_card_capacity_histograms.csv,pct_0-2,Share of rooftops in capacity bin 0-2 kW in Figure 2e,percent
+data/municipal_card_capacity_histograms.csv,pct_2-5,Share of rooftops in capacity bin 2-5 kW in Figure 2e,percent
+data/municipal_card_capacity_histograms.csv,pct_5-10,Share of rooftops in capacity bin 5-10 kW in Figure 2e,percent
+data/municipal_card_capacity_histograms.csv,pct_10-20,Share of rooftops in capacity bin 10-20 kW in Figure 2e,percent
+data/municipal_card_capacity_histograms.csv,pct_20-50,Share of rooftops in capacity bin 20-50 kW in Figure 2e,percent
+data/municipal_card_capacity_histograms.csv,pct_50-100,Share of rooftops in capacity bin 50-100 kW in Figure 2e,percent
+data/municipal_card_capacity_histograms.csv,pct_100-200,Share of rooftops in capacity bin 100-200 kW in Figure 2e,percent
+data/municipal_card_capacity_histograms.csv,pct_ge200,Share of rooftops in capacity bin at least 200 kW in Figure 2e,percent
+data/municipal_demand_and_pv_feed_in.csv,jcode,Five-digit Japanese municipality code,code
+data/municipal_demand_and_pv_feed_in.csv,municipality,Municipality in Okinawa Prefecture,category
+data/municipal_demand_and_pv_feed_in.csv,grid,Isolated electricity system,category
+data/municipal_demand_and_pv_feed_in.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+data/municipal_demand_and_pv_feed_in.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+data/municipal_demand_and_pv_feed_in.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+data/municipal_population_by_pathway_and_year.csv,ssp,Japanese shared socioeconomic pathway,category
+data/municipal_population_by_pathway_and_year.csv,year,Projection year or calendar year of irradiation month,year
+data/municipal_population_by_pathway_and_year.csv,jcode,Five-digit Japanese municipality code,code
+data/municipal_population_by_pathway_and_year.csv,population,Scenario population,people
+data/municipal_solar_reference_latitudes.csv,jcode,Five-digit Japanese municipality code,code
+data/municipal_solar_reference_latitudes.csv,reference_lat_deg,Solar calculation reference latitude by municipality,degrees
+data/naha_roof_fractions_and_tokyo_suitability.csv,flat,Flat roof footprint share,fraction
+data/naha_roof_fractions_and_tokyo_suitability.csv,gable,Gable and shed footprint share,fraction
+data/naha_roof_fractions_and_tokyo_suitability.csv,hip,Hip roof footprint share,fraction
+data/naha_roof_fractions_and_tokyo_suitability.csv,complex,Complex roof footprint share,fraction
+data/naha_roof_fractions_and_tokyo_suitability.csv,naha_count,Classified Naha buildings in size bin,buildings
+data/naha_roof_fractions_and_tokyo_suitability.csv,lower_m2,Inclusive lower footprint bound,m2
+data/naha_roof_fractions_and_tokyo_suitability.csv,available_flat,Available area divided by measured flat footprint,fraction
+data/naha_roof_fractions_and_tokyo_suitability.csv,available_pitched,Available area divided by measured pitched footprint,fraction
+data/official_download_manifest.csv,filename,Utility file basename,category
+data/official_download_manifest.csv,purpose,Original input group or optional check,text
+data/official_download_manifest.csv,format,Expected response format,text
+data/official_download_manifest.csv,url,Public source location,category
+data/official_download_manifest.csv,archive_sha256,SHA256 of the matching study file if archived,text
+data/okinawa_municipal_boundaries_epsg6683.csv,jcode,Five-digit Japanese municipality code,code
+data/okinawa_municipal_boundaries_epsg6683.csv,boundary_wkt,"Municipal polygon or multipolygon in EPSG 6683, WKT coordinates ordered easting and northing",m
+data/parameters.csv,parameter,Input key,text
+data/parameters.csv,value,"Cited parameter, model constant or annual control",see unit
+data/parameters.csv,unit,Unit of the reported quantity,category
+data/parameters.csv,source,Provider or model attribution,text
+data/parameters.csv,page_or_locator,Page or location in the source,text
+data/parameters.csv,url,Public source when external to the study,URL
+data/prefecture_capacity_by_flat_roof_tilt.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+data/prefecture_capacity_by_flat_roof_tilt.csv,tilt_deg,Module inclination,degrees
+data/prefecture_capacity_by_footprint_threshold.csv,area_class,Below 100 square metres or at least 100 square metres,category
+data/prefecture_capacity_by_footprint_threshold.csv,baseline_kW,Total under study coefficients,kW
+data/prefecture_capacity_by_footprint_threshold.csv,alternative_kW,Total under prefectural coefficients,kW
+data/pv_use_and_curtailment_by_installed_fraction.csv,case,Dispatch case or observed series,category
+data/pv_use_and_curtailment_by_installed_fraction.csv,fraction,Installed share of total rooftop capacity,fraction
+data/pv_use_and_curtailment_by_installed_fraction.csv,direct_MWh,PV used directly,MWh
+data/pv_use_and_curtailment_by_installed_fraction.csv,sent_MWh,PV supplied by storage,MWh
+data/pv_use_and_curtailment_by_installed_fraction.csv,spill_MWh,PV curtailed,MWh
+data/pv_use_and_curtailment_by_installed_fraction.csv,generation_MWh,PV generation before curtailment,MWh
+data/pv_use_and_curtailment_by_installed_fraction.csv,loss_MWh,Storage losses,MWh
+data/pv_use_and_curtailment_by_installed_fraction.csv,final_MWh,End-of-year storage content,MWh
+data/remote_grid_capacity_distribution.csv,grid,Isolated electricity system,category
+data/remote_grid_capacity_distribution.csv,capacity_class,Lower-inclusive size bin. Final bin starts at 200,kW
+data/remote_grid_capacity_distribution.csv,capacity_MW,"Total capacity in the bin, blank where suppressed for disclosure control",MW
+data/remote_grid_smoothed_capacity_curves.csv,grid,Isolated electricity system,category
+data/remote_grid_smoothed_capacity_curves.csv,log10_kW,Capacity evaluation coordinate,log10(kW)
+data/remote_grid_smoothed_capacity_curves.csv,capacity_kW,Grid coordinate for the smoothed density,kW
+data/remote_grid_smoothed_capacity_curves.csv,PDF_pct,Gaussian density scaled to a 4/55 decade class,percent
+data/remote_grid_smoothed_capacity_curves.csv,CDF_pct,Smoothed cumulative distribution,percent
+data/remote_grid_smoothed_capacity_curves.csv,median_kW,Median capacity across a system,kW
+data/remote_grid_smoothed_capacity_curves.csv,bandwidth_decades,Gaussian smoothing bandwidth in decades,log10(kW)
+data/rooftop_capacity_by_grid.csv,grid,Isolated electricity system,category
+data/rooftop_capacity_by_grid.csv,buildings,Aggregate count,buildings
+data/rooftop_capacity_by_grid.csv,area_m2,Total building footprint,m2
+data/rooftop_capacity_by_grid.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+data/rooftop_capacity_by_grid.csv,generation_MWh,PV generation before curtailment,MWh
+data/rooftop_capacity_by_municipality.csv,jcode,Five-digit Japanese municipality code,code
+data/rooftop_capacity_by_municipality.csv,buildings,Aggregate count,buildings
+data/rooftop_capacity_by_municipality.csv,area_m2,Total building footprint,m2
+data/rooftop_capacity_by_municipality.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+data/rooftop_capacity_by_municipality.csv,generation_MWh,PV generation before curtailment,MWh
+results/city_balance.csv,jcode,Five-digit Japanese municipality code,code
+results/city_balance.csv,municipality,Municipality in Okinawa Prefecture,category
+results/city_balance.csv,grid,Isolated electricity system,category
+results/city_balance.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+results/city_balance.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+results/city_balance.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+results/city_balance.csv,buildings,Aggregate count,buildings
+results/city_balance.csv,area_m2,Total building footprint,m2
+results/city_balance.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/city_balance.csv,generation_MWh,PV generation before curtailment,MWh
+results/city_balance.csv,demand_MWh,Electricity demand,MWh
+results/city_balance.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+results/city_balance.csv,mean_footprint_m2,Mean footprint area,m2
+results/city_balance.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/city_projections.csv,ssp,Japanese shared socioeconomic pathway,category
+results/city_projections.csv,year,Projection year or calendar year of irradiation month,year
+results/city_projections.csv,jcode,Five-digit Japanese municipality code,code
+results/city_projections.csv,population,Scenario population,people
+results/city_projections.csv,grid,Isolated electricity system,category
+results/city_projections.csv,base_population,Population in 2025 for the same pathway,people
+results/city_projections.csv,population_ratio,Population divided by 2025 population,fraction
+results/city_projections.csv,generation_MWh,PV generation before curtailment,MWh
+results/city_projections.csv,demand_MWh,Electricity demand,MWh
+results/city_projections.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/city_projections.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+results/coverage.csv,item,"Table, figure or analysis component",category
+results/coverage.csv,status,Availability in this run,text
+results/coverage.csv,scope,"Source dependency, blank if available",text
+results/F1c.csv,grid,Isolated electricity system,category
+results/F1c.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+results/F1c.csv,buildings,Aggregate count,buildings
+results/F1c.csv,area_m2,Total building footprint,m2
+results/F1c.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F1c.csv,generation_MWh,PV generation before curtailment,MWh
+results/F1c.csv,demand_MWh,Electricity demand,MWh
+results/F1c.csv,mean_footprint_m2,Mean footprint area,m2
+results/F1c.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+results/F1c.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/F1d_bins.csv,grid,Isolated electricity system,category
+results/F1d_bins.csv,capacity_class,Lower-inclusive size bin. Final bin starts at 200,kW
+results/F1d_bins.csv,capacity_MW,"Total capacity in the bin, blank where suppressed for disclosure control",MW
+results/F1d_distribution.csv,grid,Isolated electricity system,category
+results/F1d_distribution.csv,log10_kW,Capacity evaluation coordinate,log10(kW)
+results/F1d_distribution.csv,capacity_kW,Grid coordinate for the smoothed density,kW
+results/F1d_distribution.csv,PDF_pct,Gaussian density scaled to a 4/55 decade class,percent
+results/F1d_distribution.csv,CDF_pct,Smoothed cumulative distribution,percent
+results/F1d_distribution.csv,median_kW,Median capacity across a system,kW
+results/F1d_distribution.csv,bandwidth_decades,Gaussian smoothing bandwidth in decades,log10(kW)
+results/F2a_annual.csv,group,Demand classification,category
+results/F2a_annual.csv,item,Customer segment or voltage class,category
+results/F2a_annual.csv,pct,Demand share,percent
+results/F2a_structure.csv,month,Calendar month or year-month,month
+results/F2a_structure.csv,extra_high_pct,Extra-high-voltage share,percent
+results/F2a_structure.csv,high_pct,High-voltage share,percent
+results/F2a_structure.csv,low_pct,Low-voltage share,percent
+results/F2bc.csv,jcode,Five-digit Japanese municipality code,code
+results/F2bc.csv,municipality,Municipality in Okinawa Prefecture,category
+results/F2bc.csv,grid,Isolated electricity system,category
+results/F2bc.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+results/F2bc.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+results/F2bc.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+results/F2bc.csv,buildings,Aggregate count,buildings
+results/F2bc.csv,area_m2,Total building footprint,m2
+results/F2bc.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F2bc.csv,generation_MWh,PV generation before curtailment,MWh
+results/F2bc.csv,demand_MWh,Electricity demand,MWh
+results/F2bc.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+results/F2bc.csv,mean_footprint_m2,Mean footprint area,m2
+results/F2bc.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/F2bc.csv,log2_R,Base-two logarithm of annual generation to demand,log2 ratio
+results/F2d.csv,grid,Isolated electricity system,category
+results/F2d.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+results/F2d.csv,buildings,Aggregate count,buildings
+results/F2d.csv,area_m2,Total building footprint,m2
+results/F2d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F2d.csv,generation_MWh,PV generation before curtailment,MWh
+results/F2d.csv,demand_MWh,Electricity demand,MWh
+results/F2d.csv,mean_footprint_m2,Mean footprint area,m2
+results/F2d.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+results/F2d.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/F2e.csv,jcode,Five-digit Japanese municipality code,code
+results/F2e.csv,municipality,Municipality in Okinawa Prefecture,category
+results/F2e.csv,grid,Isolated electricity system,category
+results/F2e.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+results/F2e.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+results/F2e.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+results/F2e.csv,buildings,Aggregate count,buildings
+results/F2e.csv,area_m2,Total building footprint,m2
+results/F2e.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F2e.csv,generation_MWh,PV generation before curtailment,MWh
+results/F2e.csv,demand_MWh,Electricity demand,MWh
+results/F2e.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+results/F2e.csv,mean_footprint_m2,Mean footprint area,m2
+results/F2e.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/F2e.csv,pct_0-2,Share of rooftops in capacity bin 0-2 kW in Figure 2e,percent
+results/F2e.csv,pct_2-5,Share of rooftops in capacity bin 2-5 kW in Figure 2e,percent
+results/F2e.csv,pct_5-10,Share of rooftops in capacity bin 5-10 kW in Figure 2e,percent
+results/F2e.csv,pct_10-20,Share of rooftops in capacity bin 10-20 kW in Figure 2e,percent
+results/F2e.csv,pct_20-50,Share of rooftops in capacity bin 20-50 kW in Figure 2e,percent
+results/F2e.csv,pct_50-100,Share of rooftops in capacity bin 50-100 kW in Figure 2e,percent
+results/F2e.csv,pct_100-200,Share of rooftops in capacity bin 100-200 kW in Figure 2e,percent
+results/F2e.csv,pct_ge200,Share of rooftops in capacity bin at least 200 kW in Figure 2e,percent
+results/F3c.csv,limit,Maximum annual curtailed share,fraction
+results/F3c.csv,floor_MW,Minimum generation on the main grid,MW
+results/F3c.csv,k,Storage energy per installed PV power,kWh/kW
+results/F3c.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+results/F3c.csv,spill,Curtailed share at hosting capacity,fraction
+results/F3c.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+results/F3c.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+results/F3d.csv,case,Dispatch case or observed series,category
+results/F3d.csv,fraction,Installed share of total rooftop capacity,fraction
+results/F3d.csv,direct_MWh,PV used directly,MWh
+results/F3d.csv,sent_MWh,PV supplied by storage,MWh
+results/F3d.csv,spill_MWh,PV curtailed,MWh
+results/F3d.csv,generation_MWh,PV generation before curtailment,MWh
+results/F3d.csv,loss_MWh,Storage losses,MWh
+results/F3d.csv,final_MWh,End-of-year storage content,MWh
+results/F3d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F3d.csv,direct_pct,PV used directly relative to annual demand,percent
+results/F3d.csv,sent_pct,PV supplied by storage relative to annual demand,percent
+results/F3d.csv,spill_pct,PV curtailed relative to annual demand,percent
+results/F3d.csv,generation_pct,PV generation before curtailment relative to annual demand,percent
+results/F3d.csv,loss_pct,Storage losses relative to annual demand,percent
+results/F3d.csv,final_pct,End-of-year storage content relative to annual demand,percent
+results/F4a.csv,ssp,Japanese shared socioeconomic pathway,category
+results/F4a.csv,year,Projection year or calendar year of irradiation month,year
+results/F4a.csv,jcode,Five-digit Japanese municipality code,code
+results/F4a.csv,population,Scenario population,people
+results/F4a.csv,grid,Isolated electricity system,category
+results/F4a.csv,base_population,Population in 2025 for the same pathway,people
+results/F4a.csv,population_ratio,Population divided by 2025 population,fraction
+results/F4a.csv,generation_MWh,PV generation before curtailment,MWh
+results/F4a.csv,demand_MWh,Electricity demand,MWh
+results/F4a.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/F4a.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+results/F4a.csv,changed,Class differs from the 2025 class,boolean
+results/F4bc.csv,grid,Isolated electricity system,category
+results/F4bc.csv,year,Projection year or calendar year of irradiation month,year
+results/F4bc.csv,R_SSP2,Annual self-sufficiency under SSP2,percent
+results/F4bc.csv,R_min,Annual self-sufficiency lowest among five pathways,percent
+results/F4bc.csv,R_max,Annual self-sufficiency highest among five pathways,percent
+results/F4bc.csv,cur_SSP2,Annual curtailed share under SSP2,percent
+results/F4bc.csv,cur_min,Annual curtailed share lowest among five pathways,percent
+results/F4bc.csv,cur_max,Annual curtailed share highest among five pathways,percent
+results/F4bc.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+results/F5a.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+results/F5a.csv,capacity_MW_pct,Share of rooftop capacity,percent
+results/F5a.csv,buildings_pct,Share of buildings,percent
+results/F5b.csv,window,Local study area A or B,category
+results/F5b.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+results/F5b.csv,share_pct,"Capacity share within the inset, rounded in public data",percent
+results/F5c_blocks.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+results/F5c_blocks.csv,buildings,Aggregate count,buildings
+results/F5c_blocks.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F5c_blocks.csv,cumulative_count,Cumulative roof count through block,buildings
+results/F5c_blocks.csv,cumulative_MW,Cumulative capacity across blocks,MW
+results/F5d.csv,type_name,Functional building class,category
+results/F5d.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+results/F5d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F5d.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+results/F5d.csv,cum_pct,Cumulative share of capacity in parent group,percent
+results/F5e.csv,jcode,Five-digit Japanese municipality code,code
+results/F5e.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+results/F5e.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/F5e.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+results/F5e.csv,cum_pct,Cumulative share of capacity in parent group,percent
+results/grid_balance.csv,grid,Isolated electricity system,category
+results/grid_balance.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+results/grid_balance.csv,buildings,Aggregate count,buildings
+results/grid_balance.csv,area_m2,Total building footprint,m2
+results/grid_balance.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/grid_balance.csv,generation_MWh,PV generation before curtailment,MWh
+results/grid_balance.csv,demand_MWh,Electricity demand,MWh
+results/grid_balance.csv,mean_footprint_m2,Mean footprint area,m2
+results/grid_balance.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+results/grid_balance.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/grid_projections.csv,grid,Isolated electricity system,category
+results/grid_projections.csv,ssp,Japanese shared socioeconomic pathway,category
+results/grid_projections.csv,year,Projection year or calendar year of irradiation month,year
+results/grid_projections.csv,population,Scenario population,people
+results/grid_projections.csv,base_population,Population in 2025 for the same pathway,people
+results/grid_projections.csv,population_ratio,Population divided by 2025 population,fraction
+results/grid_projections.csv,generation_MWh,PV generation before curtailment,MWh
+results/grid_projections.csv,demand_MWh,Electricity demand,MWh
+results/grid_projections.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/grid_projections.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+results/grid_projections.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+results/grid_projections.csv,cur_pct,Annual curtailed share by pathway,percent
+results/grid_projections.csv,R_pct,Annual self-sufficiency by pathway,percent
+results/historical.csv,fy,Fiscal year starting in April,year
+results/historical.csv,peak_fraction,Fitted regional minimum relative to the regional peak in the same fiscal year,fraction
+results/historical.csv,floor_MW,Minimum generation on the main grid,MW
+results/historical.csv,scaled_MW,Fitted peak fraction applied to FY2025 main grid peak,MW
+results/municipal_layers.csv,jcode,Five-digit Japanese municipality code,code
+results/municipal_layers.csv,boundary_wkt,"Municipal polygon or multipolygon in EPSG 6683, WKT coordinates ordered easting and northing",m
+results/municipal_layers.csv,municipality,Municipality in Okinawa Prefecture,category
+results/municipal_layers.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/municipal_layers.csv,R_2025,Annual generation to demand in 2025 under SSP2,fraction
+results/municipal_layers.csv,R_2030,Annual generation to demand in 2030 under SSP2,fraction
+results/municipal_layers.csv,R_2040,Annual generation to demand in 2040 under SSP2,fraction
+results/municipal_layers.csv,R_2050,Annual generation to demand in 2050 under SSP2,fraction
+results/municipal_layers.csv,card,Included in the six municipality profiles,boolean
+results/S1.csv,grid,Isolated electricity system,category
+results/S1.csv,buildings,Aggregate count,buildings
+results/S1.csv,area_m2,Total building footprint,m2
+results/S1.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/S1.csv,generation_MWh,PV generation before curtailment,MWh
+results/S1.csv,demand_MWh,Electricity demand,MWh
+results/S1.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+results/S1.csv,buildings_pct,Share of buildings,percent
+results/S1.csv,capacity_MW_pct,Share of rooftop capacity,percent
+results/S1.csv,demand_MWh_pct,Share of electricity demand,percent
+results/S2.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+results/S2.csv,min_kW,Rounded lower group bound. Zero denotes less than 0.1,kW
+results/S2.csv,max_kW,Rounded upper group bound,kW
+results/S2.csv,military_count,Centroids inside the military land union,buildings
+results/S2.csv,military_MW,Capacity on military land,MW
+results/S2.csv,unseen_count,Retained outlines without a building visible in imagery,buildings
+results/S2.csv,unseen_MW,Capacity on outlines retained for image sensitivity,MW
+results/S2.csv,buildings,Aggregate count,buildings
+results/S2.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+results/S2.csv,buildings_pct,Share of buildings,percent
+results/S2.csv,cum_buildings,Cumulative roof count through tier,buildings
+results/S2.csv,capacity_MW_pct,Share of rooftop capacity,percent
+results/S2.csv,cum_capacity_MW,Cumulative capacity across tiers,MW
+results/S2.csv,cum_pct,Cumulative share of capacity in parent group,percent
+results/S3.csv,row,One-based sensitivity row excluding the header,code
+results/S3.csv,value,"Sensitivity estimate, see row key in README",see unit
+results/S3.csv,unit,Unit of the reported quantity,category
+results/S4.csv,station,Ground observation site,category
+results/S4.csv,observed_kWh_m2,Observed FY2025 irradiation,kWh/m2/year
+results/S4.csv,satellite_kWh_m2,"Annual irradiance integral at the station cell, blank without the geographic raster",kWh/m2
+results/S4.csv,bias_pct,"Annual satellite excess relative to station observation, blank without the geographic raster",percent
+results/S4.csv,normal_kWh_m2,Annual irradiation normal for 1991-2020,kWh/m2/year
+results/S4.csv,anomaly_pct,Observed irradiation difference from normal,percent
+results/S5.csv,limit,Maximum annual curtailed share,fraction
+results/S5.csv,floor_MW,Minimum generation on the main grid,MW
+results/S5.csv,k,Storage energy per installed PV power,kWh/kW
+results/S5.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+results/S5.csv,spill,Curtailed share at hosting capacity,fraction
+results/S5.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+results/S5.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+results/S6.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+results/S6.csv,floor_MW,Minimum generation on the main grid,MW
+results/S6.csv,island_existing_MWh,Main grid existing PV before curtailment,MWh
+results/S6.csv,simulated_intervals,Simulated positive curtailment intervals,intervals
+results/S6.csv,observed_intervals,Recorded positive curtailment intervals,intervals
+results/S6.csv,common_intervals,Intervals with both recorded and simulated curtailment,intervals
+results/S6.csv,observed_days,Observed curtailment days,days
+results/S6.csv,common_days,Days with observed and simulated curtailment,days
+results/S6.csv,observed_GWh,Observed PV output after curtailment,GWh
+results/S6.csv,curtailed_MWh,Observed curtailed energy,MWh
+results/S6.csv,demand_GWh,Electricity demand,GWh
+results/S6.csv,equivalent_MW,Installed PV energy expressed as equivalent modeled rooftop capacity,MW
+results/S6.csv,yield_kWh_kW,Annual output per installed kW on the main grid,kWh/kW
+results/S6.csv,peak_MW,Main grid peak,MW
+results/S6.csv,reported_connection_MW,End of March connected PV,MW
+results/S6.csv,floor_base_MW,Reference policy floor,MW
+results/S6.csv,floor_low_MW,Reduced policy floor,MW
+results/S6.csv,floor_2022_MW,Equivalent main grid minimum from FY2022,MW
+results/S6.csv,floor_2023_MW,Equivalent main grid minimum from FY2023,MW
+results/S6.csv,floor_2024_MW,Equivalent main grid minimum from FY2024,MW
+results/S7.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+results/S7.csv,floor_MW,Minimum generation on the main grid,MW
+results/S7.csv,k,Storage energy per installed PV power,kWh/kW
+results/S7.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+results/S7.csv,additional_MW,Capacity that can be added with existing PV in place,MW
+results/S7.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+results/S7.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+results/S7.csv,occupied_pct,Equivalent existing capacity divided by hosting capacity,percent
+results/S8.csv,grid,Isolated electricity system,category
+results/S8.csv,year,Projection year or calendar year of irradiation month,year
+results/S8.csv,R_SSP2,Annual self-sufficiency under SSP2,percent
+results/S8.csv,R_min,Annual self-sufficiency lowest among five pathways,percent
+results/S8.csv,R_max,Annual self-sufficiency highest among five pathways,percent
+results/S8.csv,cur_SSP2,Annual curtailed share under SSP2,percent
+results/S8.csv,cur_min,Annual curtailed share lowest among five pathways,percent
+results/S8.csv,cur_max,Annual curtailed share highest among five pathways,percent
+results/S8.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+results/specific_yield.csv,jcode,Five-digit Japanese municipality code,code
+results/specific_yield.csv,roof_form,"F flat, G gable, H hip, C complex",category
+results/specific_yield.csv,scenario,Yield configuration,category
+results/specific_yield.csv,tilt_deg,Module inclination,degrees
+results/specific_yield.csv,azimuth_yield_factor,Roof orientation adjustment,fraction
+results/specific_yield.csv,annual_yield_pr0845_kwh_per_kw,Annual specific PV yield at a performance ratio of 0.845,kWh/kW
+private/original_results/city_balance.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/city_balance.csv,municipality,Municipality in Okinawa Prefecture,category
+private/original_results/city_balance.csv,grid,Isolated electricity system,category
+private/original_results/city_balance.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+private/original_results/city_balance.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+private/original_results/city_balance.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+private/original_results/city_balance.csv,buildings,Aggregate count,buildings
+private/original_results/city_balance.csv,area_m2,Total building footprint,m2
+private/original_results/city_balance.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/city_balance.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/city_balance.csv,demand_MWh,Electricity demand,MWh
+private/original_results/city_balance.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+private/original_results/city_balance.csv,mean_footprint_m2,Mean footprint area,m2
+private/original_results/city_balance.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/city_projections.csv,ssp,Japanese shared socioeconomic pathway,category
+private/original_results/city_projections.csv,year,Projection year or calendar year of irradiation month,year
+private/original_results/city_projections.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/city_projections.csv,population,Scenario population,people
+private/original_results/city_projections.csv,grid,Isolated electricity system,category
+private/original_results/city_projections.csv,base_population,Population in 2025 for the same pathway,people
+private/original_results/city_projections.csv,population_ratio,Population divided by 2025 population,fraction
+private/original_results/city_projections.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/city_projections.csv,demand_MWh,Electricity demand,MWh
+private/original_results/city_projections.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/city_projections.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+private/original_results/coverage.csv,item,"Table, figure or analysis component",category
+private/original_results/coverage.csv,status,Availability in this run,text
+private/original_results/coverage.csv,scope,"Source dependency, blank if available",text
+private/original_results/F1c.csv,grid,Isolated electricity system,category
+private/original_results/F1c.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+private/original_results/F1c.csv,buildings,Aggregate count,buildings
+private/original_results/F1c.csv,area_m2,Total building footprint,m2
+private/original_results/F1c.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F1c.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/F1c.csv,demand_MWh,Electricity demand,MWh
+private/original_results/F1c.csv,mean_footprint_m2,Mean footprint area,m2
+private/original_results/F1c.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+private/original_results/F1c.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/F1d_bins.csv,grid,Isolated electricity system,category
+private/original_results/F1d_bins.csv,capacity_class,Lower-inclusive size bin. Final bin starts at 200,kW
+private/original_results/F1d_bins.csv,capacity_MW,"Total capacity in the bin, blank where suppressed for disclosure control",MW
+private/original_results/F1d_distribution.csv,grid,Isolated electricity system,category
+private/original_results/F1d_distribution.csv,log10_kW,Capacity evaluation coordinate,log10(kW)
+private/original_results/F1d_distribution.csv,capacity_kW,Grid coordinate for the smoothed density,kW
+private/original_results/F1d_distribution.csv,PDF_pct,Gaussian density scaled to a 4/55 decade class,percent
+private/original_results/F1d_distribution.csv,CDF_pct,Smoothed cumulative distribution,percent
+private/original_results/F1d_distribution.csv,median_kW,Median capacity across a system,kW
+private/original_results/F1d_distribution.csv,bandwidth_decades,Gaussian smoothing bandwidth in decades,log10(kW)
+private/original_results/F2a_annual.csv,group,Demand classification,category
+private/original_results/F2a_annual.csv,item,Customer segment or voltage class,category
+private/original_results/F2a_annual.csv,pct,Demand share,percent
+private/original_results/F2a_day.csv,period,"Annual, April or August mean",category
+private/original_results/F2a_day.csv,start,Half-hour interval start,JST
+private/original_results/F2a_day.csv,demand_MW,Mean load,MW
+private/original_results/F2a_day.csv,rooftop_MW,Mean rooftop PV output,MW
+private/original_results/F2a_month.csv,month,Calendar month or year-month,month
+private/original_results/F2a_month.csv,demand_GWh,Electricity demand,GWh
+private/original_results/F2a_month.csv,rooftop_GWh,Modeled rooftop energy,GWh
+private/original_results/F2a_month.csv,deficit_GWh,Demand less annual-profile-scaled rooftop generation,GWh
+private/original_results/F2a_structure.csv,month,Calendar month or year-month,month
+private/original_results/F2a_structure.csv,extra_high_pct,Extra-high-voltage share,percent
+private/original_results/F2a_structure.csv,high_pct,High-voltage share,percent
+private/original_results/F2a_structure.csv,low_pct,Low-voltage share,percent
+private/original_results/F2a_structure.csv,lighting_pct,Lighting share,percent
+private/original_results/F2a_structure.csv,power_pct,Power share,percent
+private/original_results/F2bc.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/F2bc.csv,municipality,Municipality in Okinawa Prefecture,category
+private/original_results/F2bc.csv,grid,Isolated electricity system,category
+private/original_results/F2bc.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+private/original_results/F2bc.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+private/original_results/F2bc.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+private/original_results/F2bc.csv,buildings,Aggregate count,buildings
+private/original_results/F2bc.csv,area_m2,Total building footprint,m2
+private/original_results/F2bc.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F2bc.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/F2bc.csv,demand_MWh,Electricity demand,MWh
+private/original_results/F2bc.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+private/original_results/F2bc.csv,mean_footprint_m2,Mean footprint area,m2
+private/original_results/F2bc.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/F2bc.csv,log2_R,Base-two logarithm of annual generation to demand,log2 ratio
+private/original_results/F2d.csv,grid,Isolated electricity system,category
+private/original_results/F2d.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+private/original_results/F2d.csv,buildings,Aggregate count,buildings
+private/original_results/F2d.csv,area_m2,Total building footprint,m2
+private/original_results/F2d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F2d.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/F2d.csv,demand_MWh,Electricity demand,MWh
+private/original_results/F2d.csv,mean_footprint_m2,Mean footprint area,m2
+private/original_results/F2d.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+private/original_results/F2d.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/F2e.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/F2e.csv,municipality,Municipality in Okinawa Prefecture,category
+private/original_results/F2e.csv,grid,Isolated electricity system,category
+private/original_results/F2e.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+private/original_results/F2e.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+private/original_results/F2e.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+private/original_results/F2e.csv,buildings,Aggregate count,buildings
+private/original_results/F2e.csv,area_m2,Total building footprint,m2
+private/original_results/F2e.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F2e.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/F2e.csv,demand_MWh,Electricity demand,MWh
+private/original_results/F2e.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+private/original_results/F2e.csv,mean_footprint_m2,Mean footprint area,m2
+private/original_results/F2e.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/F2e.csv,pct_0-2,Share of rooftops in capacity bin 0-2 kW in Figure 2e,percent
+private/original_results/F2e.csv,pct_2-5,Share of rooftops in capacity bin 2-5 kW in Figure 2e,percent
+private/original_results/F2e.csv,pct_5-10,Share of rooftops in capacity bin 5-10 kW in Figure 2e,percent
+private/original_results/F2e.csv,pct_10-20,Share of rooftops in capacity bin 10-20 kW in Figure 2e,percent
+private/original_results/F2e.csv,pct_20-50,Share of rooftops in capacity bin 20-50 kW in Figure 2e,percent
+private/original_results/F2e.csv,pct_50-100,Share of rooftops in capacity bin 50-100 kW in Figure 2e,percent
+private/original_results/F2e.csv,pct_100-200,Share of rooftops in capacity bin 100-200 kW in Figure 2e,percent
+private/original_results/F2e.csv,pct_ge200,Share of rooftops in capacity bin at least 200 kW in Figure 2e,percent
+private/original_results/F3a_model.csv,case,Dispatch case or observed series,category
+private/original_results/F3a_model.csv,slot,Interval index starting at zero at midnight in Japan,half-hour
+private/original_results/F3a_model.csv,other_MWh,Non-PV supply,MWh
+private/original_results/F3a_model.csv,direct_MWh,PV used directly,MWh
+private/original_results/F3a_model.csv,charge_MWh,Energy assigned to charging,MWh
+private/original_results/F3a_model.csv,sent_MWh,PV supplied by storage,MWh
+private/original_results/F3a_model.csv,spill_MWh,PV curtailed,MWh
+private/original_results/F3a_model.csv,soc_MWh,Stored energy,MWh
+private/original_results/F3a_model.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/F3a_model.csv,other_MW,Non-PV supply,MW
+private/original_results/F3a_model.csv,direct_MW,PV used directly,MW
+private/original_results/F3a_model.csv,charge_MW,Power assigned to charging,MW
+private/original_results/F3a_model.csv,sent_MW,Power delivered from storage,MW
+private/original_results/F3a_model.csv,spill_MW,Curtailed PV power,MW
+private/original_results/F3a_model.csv,generation_MW,Available PV output,MW
+private/original_results/F3a_observed.csv,d,Demand in the region,MW
+private/original_results/F3a_observed.csv,th,Thermal output,MW
+private/original_results/F3a_observed.csv,bio,Biomass output,MW
+private/original_results/F3a_observed.csv,pv,Observed PV generation,MW
+private/original_results/F3a_observed.csv,ct,Curtailed PV generation,MW
+private/original_results/F3a_observed.csv,available,PV generation before curtailment,MW
+private/original_results/F3a_observed.csv,other_MW,Non-PV supply,MW
+private/original_results/F3b.csv,case,Dispatch case or observed series,category
+private/original_results/F3b.csv,month,Calendar month or year-month,month
+private/original_results/F3b.csv,demand_GWh,Electricity demand,GWh
+private/original_results/F3b.csv,direct_GWh,PV used directly,GWh
+private/original_results/F3b.csv,sent_GWh,PV supplied by storage,GWh
+private/original_results/F3b.csv,spill_GWh,PV curtailed,GWh
+private/original_results/F3b.csv,available_GWh,PV energy before curtailment,GWh
+private/original_results/F3b.csv,charge_GWh,Surplus PV entering storage,GWh
+private/original_results/F3b.csv,other_GWh,Load served by sources other than PV or stored PV,GWh
+private/original_results/F3c.csv,limit,Maximum annual curtailed share,fraction
+private/original_results/F3c.csv,floor_MW,Minimum generation on the main grid,MW
+private/original_results/F3c.csv,k,Storage energy per installed PV power,kWh/kW
+private/original_results/F3c.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+private/original_results/F3c.csv,spill,Curtailed share at hosting capacity,fraction
+private/original_results/F3c.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+private/original_results/F3c.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/original_results/F3d.csv,case,Dispatch case or observed series,category
+private/original_results/F3d.csv,fraction,Installed share of total rooftop capacity,fraction
+private/original_results/F3d.csv,direct_MWh,PV used directly,MWh
+private/original_results/F3d.csv,sent_MWh,PV supplied by storage,MWh
+private/original_results/F3d.csv,spill_MWh,PV curtailed,MWh
+private/original_results/F3d.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/F3d.csv,loss_MWh,Storage losses,MWh
+private/original_results/F3d.csv,final_MWh,End-of-year storage content,MWh
+private/original_results/F3d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F3d.csv,direct_pct,PV used directly relative to annual demand,percent
+private/original_results/F3d.csv,sent_pct,PV supplied by storage relative to annual demand,percent
+private/original_results/F3d.csv,spill_pct,PV curtailed relative to annual demand,percent
+private/original_results/F3d.csv,generation_pct,PV generation before curtailment relative to annual demand,percent
+private/original_results/F3d.csv,loss_pct,Storage losses relative to annual demand,percent
+private/original_results/F3d.csv,final_pct,End-of-year storage content relative to annual demand,percent
+private/original_results/F4a.csv,ssp,Japanese shared socioeconomic pathway,category
+private/original_results/F4a.csv,year,Projection year or calendar year of irradiation month,year
+private/original_results/F4a.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/F4a.csv,population,Scenario population,people
+private/original_results/F4a.csv,grid,Isolated electricity system,category
+private/original_results/F4a.csv,base_population,Population in 2025 for the same pathway,people
+private/original_results/F4a.csv,population_ratio,Population divided by 2025 population,fraction
+private/original_results/F4a.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/F4a.csv,demand_MWh,Electricity demand,MWh
+private/original_results/F4a.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/F4a.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+private/original_results/F4a.csv,changed,Class differs from the 2025 class,boolean
+private/original_results/F4bc.csv,grid,Isolated electricity system,category
+private/original_results/F4bc.csv,year,Projection year or calendar year of irradiation month,year
+private/original_results/F4bc.csv,R_SSP2,Annual self-sufficiency under SSP2,percent
+private/original_results/F4bc.csv,R_min,Annual self-sufficiency lowest among five pathways,percent
+private/original_results/F4bc.csv,R_max,Annual self-sufficiency highest among five pathways,percent
+private/original_results/F4bc.csv,cur_SSP2,Annual curtailed share under SSP2,percent
+private/original_results/F4bc.csv,cur_min,Annual curtailed share lowest among five pathways,percent
+private/original_results/F4bc.csv,cur_max,Annual curtailed share highest among five pathways,percent
+private/original_results/F4bc.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+private/original_results/F5a.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/original_results/F5a.csv,capacity_MW_pct,Share of rooftop capacity,percent
+private/original_results/F5a.csv,buildings_pct,Share of buildings,percent
+private/original_results/F5b.csv,window,Local study area A or B,category
+private/original_results/F5b.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/original_results/F5b.csv,share_pct,"Capacity share within the inset, rounded in public data",percent
+private/original_results/F5c_blocks.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/original_results/F5c_blocks.csv,buildings,Aggregate count,buildings
+private/original_results/F5c_blocks.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F5c_blocks.csv,cumulative_count,Cumulative roof count through block,buildings
+private/original_results/F5c_blocks.csv,cumulative_MW,Cumulative capacity across blocks,MW
+private/original_results/F5d.csv,type_name,Functional building class,category
+private/original_results/F5d.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/original_results/F5d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F5d.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/original_results/F5d.csv,cum_pct,Cumulative share of capacity in parent group,percent
+private/original_results/F5e.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/F5e.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/original_results/F5e.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/F5e.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/original_results/F5e.csv,cum_pct,Cumulative share of capacity in parent group,percent
+private/original_results/grid_balance.csv,grid,Isolated electricity system,category
+private/original_results/grid_balance.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+private/original_results/grid_balance.csv,buildings,Aggregate count,buildings
+private/original_results/grid_balance.csv,area_m2,Total building footprint,m2
+private/original_results/grid_balance.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/grid_balance.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/grid_balance.csv,demand_MWh,Electricity demand,MWh
+private/original_results/grid_balance.csv,mean_footprint_m2,Mean footprint area,m2
+private/original_results/grid_balance.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+private/original_results/grid_balance.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/grid_projections.csv,grid,Isolated electricity system,category
+private/original_results/grid_projections.csv,ssp,Japanese shared socioeconomic pathway,category
+private/original_results/grid_projections.csv,year,Projection year or calendar year of irradiation month,year
+private/original_results/grid_projections.csv,population,Scenario population,people
+private/original_results/grid_projections.csv,base_population,Population in 2025 for the same pathway,people
+private/original_results/grid_projections.csv,population_ratio,Population divided by 2025 population,fraction
+private/original_results/grid_projections.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/grid_projections.csv,demand_MWh,Electricity demand,MWh
+private/original_results/grid_projections.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/grid_projections.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+private/original_results/grid_projections.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+private/original_results/grid_projections.csv,cur_pct,Annual curtailed share by pathway,percent
+private/original_results/grid_projections.csv,R_pct,Annual self-sufficiency by pathway,percent
+private/original_results/historical.csv,fy,Fiscal year starting in April,year
+private/original_results/historical.csv,regional_floor_MW,Fitted prefectural floor,MW
+private/original_results/historical.csv,regional_peak_MW,Prefectural peak load,MW
+private/original_results/historical.csv,floor_MW,Minimum generation on the main grid,MW
+private/original_results/historical.csv,scaled_MW,Fitted peak fraction applied to FY2025 main grid peak,MW
+private/original_results/municipal_layers.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/municipal_layers.csv,boundary_wkt,"Municipal polygon or multipolygon in EPSG 6683, WKT coordinates ordered easting and northing",m
+private/original_results/municipal_layers.csv,municipality,Municipality in Okinawa Prefecture,category
+private/original_results/municipal_layers.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/municipal_layers.csv,R_2025,Annual generation to demand in 2025 under SSP2,fraction
+private/original_results/municipal_layers.csv,R_2030,Annual generation to demand in 2030 under SSP2,fraction
+private/original_results/municipal_layers.csv,R_2040,Annual generation to demand in 2040 under SSP2,fraction
+private/original_results/municipal_layers.csv,R_2050,Annual generation to demand in 2050 under SSP2,fraction
+private/original_results/municipal_layers.csv,card,Included in the six municipality profiles,boolean
+private/original_results/S1.csv,grid,Isolated electricity system,category
+private/original_results/S1.csv,buildings,Aggregate count,buildings
+private/original_results/S1.csv,area_m2,Total building footprint,m2
+private/original_results/S1.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/S1.csv,generation_MWh,PV generation before curtailment,MWh
+private/original_results/S1.csv,demand_MWh,Electricity demand,MWh
+private/original_results/S1.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/original_results/S1.csv,buildings_pct,Share of buildings,percent
+private/original_results/S1.csv,capacity_MW_pct,Share of rooftop capacity,percent
+private/original_results/S1.csv,demand_MWh_pct,Share of electricity demand,percent
+private/original_results/S2.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/original_results/S2.csv,min_kW,Rounded lower group bound. Zero denotes less than 0.1,kW
+private/original_results/S2.csv,max_kW,Rounded upper group bound,kW
+private/original_results/S2.csv,military_count,Centroids inside the military land union,buildings
+private/original_results/S2.csv,military_MW,Capacity on military land,MW
+private/original_results/S2.csv,unseen_count,Retained outlines without a building visible in imagery,buildings
+private/original_results/S2.csv,unseen_MW,Capacity on outlines retained for image sensitivity,MW
+private/original_results/S2.csv,buildings,Aggregate count,buildings
+private/original_results/S2.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/original_results/S2.csv,buildings_pct,Share of buildings,percent
+private/original_results/S2.csv,cum_buildings,Cumulative roof count through tier,buildings
+private/original_results/S2.csv,capacity_MW_pct,Share of rooftop capacity,percent
+private/original_results/S2.csv,cum_capacity_MW,Cumulative capacity across tiers,MW
+private/original_results/S2.csv,cum_pct,Cumulative share of capacity in parent group,percent
+private/original_results/S3.csv,row,One-based sensitivity row excluding the header,code
+private/original_results/S3.csv,value,"Sensitivity estimate, see row key in README",see unit
+private/original_results/S3.csv,unit,Unit of the reported quantity,category
+private/original_results/S4.csv,station,Ground observation site,category
+private/original_results/S4.csv,observed_kWh_m2,Observed FY2025 irradiation,kWh/m2/year
+private/original_results/S4.csv,satellite_kWh_m2,"Annual irradiance integral at the station cell, blank without the geographic raster",kWh/m2
+private/original_results/S4.csv,bias_pct,"Annual satellite excess relative to station observation, blank without the geographic raster",percent
+private/original_results/S4.csv,normal_kWh_m2,Annual irradiation normal for 1991-2020,kWh/m2/year
+private/original_results/S4.csv,anomaly_pct,Observed irradiation difference from normal,percent
+private/original_results/S5.csv,limit,Maximum annual curtailed share,fraction
+private/original_results/S5.csv,floor_MW,Minimum generation on the main grid,MW
+private/original_results/S5.csv,k,Storage energy per installed PV power,kWh/kW
+private/original_results/S5.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+private/original_results/S5.csv,spill,Curtailed share at hosting capacity,fraction
+private/original_results/S5.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+private/original_results/S5.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/original_results/S6.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+private/original_results/S6.csv,floor_MW,Minimum generation on the main grid,MW
+private/original_results/S6.csv,available_MWh,Prefectural PV before curtailment,MWh
+private/original_results/S6.csv,island_existing_MWh,Main grid existing PV before curtailment,MWh
+private/original_results/S6.csv,simulated_intervals,Simulated positive curtailment intervals,intervals
+private/original_results/S6.csv,observed_intervals,Recorded positive curtailment intervals,intervals
+private/original_results/S6.csv,common_intervals,Intervals with both recorded and simulated curtailment,intervals
+private/original_results/S6.csv,observed_days,Observed curtailment days,days
+private/original_results/S6.csv,common_days,Days with observed and simulated curtailment,days
+private/original_results/S6.csv,observed_GWh,Observed PV output after curtailment,GWh
+private/original_results/S6.csv,curtailed_MWh,Observed curtailed energy,MWh
+private/original_results/S6.csv,demand_GWh,Electricity demand,GWh
+private/original_results/S6.csv,equivalent_MW,Installed PV energy expressed as equivalent modeled rooftop capacity,MW
+private/original_results/S6.csv,yield_kWh_kW,Annual output per installed kW on the main grid,kWh/kW
+private/original_results/S6.csv,peak_MW,Main grid peak,MW
+private/original_results/S6.csv,reported_connection_MW,End of March connected PV,MW
+private/original_results/S6.csv,floor_base_MW,Reference policy floor,MW
+private/original_results/S6.csv,floor_low_MW,Reduced policy floor,MW
+private/original_results/S6.csv,floor_2022_MW,Equivalent main grid minimum from FY2022,MW
+private/original_results/S6.csv,floor_2023_MW,Equivalent main grid minimum from FY2023,MW
+private/original_results/S6.csv,floor_2024_MW,Equivalent main grid minimum from FY2024,MW
+private/original_results/S7.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+private/original_results/S7.csv,floor_MW,Minimum generation on the main grid,MW
+private/original_results/S7.csv,k,Storage energy per installed PV power,kWh/kW
+private/original_results/S7.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+private/original_results/S7.csv,additional_MW,Capacity that can be added with existing PV in place,MW
+private/original_results/S7.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+private/original_results/S7.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/original_results/S7.csv,occupied_pct,Equivalent existing capacity divided by hosting capacity,percent
+private/original_results/S8.csv,grid,Isolated electricity system,category
+private/original_results/S8.csv,year,Projection year or calendar year of irradiation month,year
+private/original_results/S8.csv,R_SSP2,Annual self-sufficiency under SSP2,percent
+private/original_results/S8.csv,R_min,Annual self-sufficiency lowest among five pathways,percent
+private/original_results/S8.csv,R_max,Annual self-sufficiency highest among five pathways,percent
+private/original_results/S8.csv,cur_SSP2,Annual curtailed share under SSP2,percent
+private/original_results/S8.csv,cur_min,Annual curtailed share lowest among five pathways,percent
+private/original_results/S8.csv,cur_max,Annual curtailed share highest among five pathways,percent
+private/original_results/S8.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+private/original_results/specific_yield.csv,jcode,Five-digit Japanese municipality code,code
+private/original_results/specific_yield.csv,roof_form,"F flat, G gable, H hip, C complex",category
+private/original_results/specific_yield.csv,scenario,Yield configuration,category
+private/original_results/specific_yield.csv,tilt_deg,Module inclination,degrees
+private/original_results/specific_yield.csv,azimuth_yield_factor,Roof orientation adjustment,fraction
+private/original_results/specific_yield.csv,annual_yield_pr0845_kwh_per_kw,Annual specific PV yield at a performance ratio of 0.845,kWh/kW
+private/reconstructed/results/city_balance.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/city_balance.csv,municipality,Municipality in Okinawa Prefecture,category
+private/reconstructed/results/city_balance.csv,grid,Isolated electricity system,category
+private/reconstructed/results/city_balance.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+private/reconstructed/results/city_balance.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+private/reconstructed/results/city_balance.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+private/reconstructed/results/city_balance.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/city_balance.csv,area_m2,Total building footprint,m2
+private/reconstructed/results/city_balance.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/city_balance.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/city_balance.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/city_balance.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+private/reconstructed/results/city_balance.csv,mean_footprint_m2,Mean footprint area,m2
+private/reconstructed/results/city_balance.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/city_projections.csv,ssp,Japanese shared socioeconomic pathway,category
+private/reconstructed/results/city_projections.csv,year,Projection year or calendar year of irradiation month,year
+private/reconstructed/results/city_projections.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/city_projections.csv,population,Scenario population,people
+private/reconstructed/results/city_projections.csv,grid,Isolated electricity system,category
+private/reconstructed/results/city_projections.csv,base_population,Population in 2025 for the same pathway,people
+private/reconstructed/results/city_projections.csv,population_ratio,Population divided by 2025 population,fraction
+private/reconstructed/results/city_projections.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/city_projections.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/city_projections.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/city_projections.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+private/reconstructed/results/coverage.csv,item,"Table, figure or analysis component",category
+private/reconstructed/results/coverage.csv,status,Availability in this run,text
+private/reconstructed/results/coverage.csv,scope,"Source dependency, blank if available",text
+private/reconstructed/results/F1c.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F1c.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+private/reconstructed/results/F1c.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F1c.csv,area_m2,Total building footprint,m2
+private/reconstructed/results/F1c.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F1c.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/F1c.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/F1c.csv,mean_footprint_m2,Mean footprint area,m2
+private/reconstructed/results/F1c.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+private/reconstructed/results/F1c.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/F1d_bins.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F1d_bins.csv,capacity_class,Lower-inclusive size bin. Final bin starts at 200,kW
+private/reconstructed/results/F1d_bins.csv,building_count,Aggregate count in capacity class,buildings
+private/reconstructed/results/F1d_bins.csv,capacity_MW,"Total capacity in the bin, blank where suppressed for disclosure control",MW
+private/reconstructed/results/F1d_distribution.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F1d_distribution.csv,log10_kW,Capacity evaluation coordinate,log10(kW)
+private/reconstructed/results/F1d_distribution.csv,capacity_kW,Grid coordinate for the smoothed density,kW
+private/reconstructed/results/F1d_distribution.csv,PDF_pct,Gaussian density scaled to a 4/55 decade class,percent
+private/reconstructed/results/F1d_distribution.csv,CDF_pct,Smoothed cumulative distribution,percent
+private/reconstructed/results/F1d_distribution.csv,median_kW,Median capacity across a system,kW
+private/reconstructed/results/F1d_distribution.csv,bandwidth_decades,Gaussian smoothing bandwidth in decades,log10(kW)
+private/reconstructed/results/F2a_annual.csv,group,Demand classification,category
+private/reconstructed/results/F2a_annual.csv,item,Customer segment or voltage class,category
+private/reconstructed/results/F2a_annual.csv,pct,Demand share,percent
+private/reconstructed/results/F2a_day.csv,period,"Annual, April or August mean",category
+private/reconstructed/results/F2a_day.csv,start,Half-hour interval start,JST
+private/reconstructed/results/F2a_day.csv,demand_MW,Mean load,MW
+private/reconstructed/results/F2a_day.csv,rooftop_MW,Mean rooftop PV output,MW
+private/reconstructed/results/F2a_month.csv,month,Calendar month or year-month,month
+private/reconstructed/results/F2a_month.csv,demand_GWh,Electricity demand,GWh
+private/reconstructed/results/F2a_month.csv,rooftop_GWh,Modeled rooftop energy,GWh
+private/reconstructed/results/F2a_month.csv,deficit_GWh,Demand less annual-profile-scaled rooftop generation,GWh
+private/reconstructed/results/F2a_structure.csv,month,Calendar month or year-month,month
+private/reconstructed/results/F2a_structure.csv,extra_high_pct,Extra-high-voltage share,percent
+private/reconstructed/results/F2a_structure.csv,high_pct,High-voltage share,percent
+private/reconstructed/results/F2a_structure.csv,low_pct,Low-voltage share,percent
+private/reconstructed/results/F2a_structure.csv,lighting_pct,Lighting share,percent
+private/reconstructed/results/F2a_structure.csv,power_pct,Power share,percent
+private/reconstructed/results/F2bc.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/F2bc.csv,municipality,Municipality in Okinawa Prefecture,category
+private/reconstructed/results/F2bc.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F2bc.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+private/reconstructed/results/F2bc.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+private/reconstructed/results/F2bc.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+private/reconstructed/results/F2bc.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F2bc.csv,area_m2,Total building footprint,m2
+private/reconstructed/results/F2bc.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F2bc.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/F2bc.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/F2bc.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+private/reconstructed/results/F2bc.csv,mean_footprint_m2,Mean footprint area,m2
+private/reconstructed/results/F2bc.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/F2bc.csv,log2_R,Base-two logarithm of annual generation to demand,log2 ratio
+private/reconstructed/results/F2d.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F2d.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+private/reconstructed/results/F2d.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F2d.csv,area_m2,Total building footprint,m2
+private/reconstructed/results/F2d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F2d.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/F2d.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/F2d.csv,mean_footprint_m2,Mean footprint area,m2
+private/reconstructed/results/F2d.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+private/reconstructed/results/F2d.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/F2e.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/F2e.csv,municipality,Municipality in Okinawa Prefecture,category
+private/reconstructed/results/F2e.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F2e.csv,stat_demand_MWh,Reported municipal electricity demand before allocation,MWh
+private/reconstructed/results/F2e.csv,reverse_MWh,"Statistical PV feed-in, see masking flag",MWh
+private/reconstructed/results/F2e.csv,below_reporting_limit,"Masked feed-in, zero denotes a missing amount below the reporting unit",boolean
+private/reconstructed/results/F2e.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F2e.csv,area_m2,Total building footprint,m2
+private/reconstructed/results/F2e.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F2e.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/F2e.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/F2e.csv,feed_ratio,Statistical PV feed-in divided by statistical demand,fraction
+private/reconstructed/results/F2e.csv,mean_footprint_m2,Mean footprint area,m2
+private/reconstructed/results/F2e.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/F2e.csv,pct_0-2,Share of rooftops in capacity bin 0-2 kW in Figure 2e,percent
+private/reconstructed/results/F2e.csv,pct_2-5,Share of rooftops in capacity bin 2-5 kW in Figure 2e,percent
+private/reconstructed/results/F2e.csv,pct_5-10,Share of rooftops in capacity bin 5-10 kW in Figure 2e,percent
+private/reconstructed/results/F2e.csv,pct_10-20,Share of rooftops in capacity bin 10-20 kW in Figure 2e,percent
+private/reconstructed/results/F2e.csv,pct_20-50,Share of rooftops in capacity bin 20-50 kW in Figure 2e,percent
+private/reconstructed/results/F2e.csv,pct_50-100,Share of rooftops in capacity bin 50-100 kW in Figure 2e,percent
+private/reconstructed/results/F2e.csv,pct_100-200,Share of rooftops in capacity bin 100-200 kW in Figure 2e,percent
+private/reconstructed/results/F2e.csv,pct_ge200,Share of rooftops in capacity bin at least 200 kW in Figure 2e,percent
+private/reconstructed/results/F3a_model.csv,case,Dispatch case or observed series,category
+private/reconstructed/results/F3a_model.csv,slot,Interval index starting at zero at midnight in Japan,half-hour
+private/reconstructed/results/F3a_model.csv,other_MWh,Non-PV supply,MWh
+private/reconstructed/results/F3a_model.csv,direct_MWh,PV used directly,MWh
+private/reconstructed/results/F3a_model.csv,charge_MWh,Energy assigned to charging,MWh
+private/reconstructed/results/F3a_model.csv,sent_MWh,PV supplied by storage,MWh
+private/reconstructed/results/F3a_model.csv,spill_MWh,PV curtailed,MWh
+private/reconstructed/results/F3a_model.csv,soc_MWh,Stored energy,MWh
+private/reconstructed/results/F3a_model.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/F3a_model.csv,other_MW,Non-PV supply,MW
+private/reconstructed/results/F3a_model.csv,direct_MW,PV used directly,MW
+private/reconstructed/results/F3a_model.csv,charge_MW,Power assigned to charging,MW
+private/reconstructed/results/F3a_model.csv,sent_MW,Power delivered from storage,MW
+private/reconstructed/results/F3a_model.csv,spill_MW,Curtailed PV power,MW
+private/reconstructed/results/F3a_model.csv,generation_MW,Available PV output,MW
+private/reconstructed/results/F3a_observed.csv,d,Demand in the region,MW
+private/reconstructed/results/F3a_observed.csv,th,Thermal output,MW
+private/reconstructed/results/F3a_observed.csv,bio,Biomass output,MW
+private/reconstructed/results/F3a_observed.csv,pv,Observed PV generation,MW
+private/reconstructed/results/F3a_observed.csv,ct,Curtailed PV generation,MW
+private/reconstructed/results/F3a_observed.csv,available,PV generation before curtailment,MW
+private/reconstructed/results/F3a_observed.csv,other_MW,Non-PV supply,MW
+private/reconstructed/results/F3b.csv,case,Dispatch case or observed series,category
+private/reconstructed/results/F3b.csv,month,Calendar month or year-month,month
+private/reconstructed/results/F3b.csv,demand_GWh,Electricity demand,GWh
+private/reconstructed/results/F3b.csv,direct_GWh,PV used directly,GWh
+private/reconstructed/results/F3b.csv,sent_GWh,PV supplied by storage,GWh
+private/reconstructed/results/F3b.csv,spill_GWh,PV curtailed,GWh
+private/reconstructed/results/F3b.csv,available_GWh,PV energy before curtailment,GWh
+private/reconstructed/results/F3b.csv,charge_GWh,Surplus PV entering storage,GWh
+private/reconstructed/results/F3b.csv,other_GWh,Load served by sources other than PV or stored PV,GWh
+private/reconstructed/results/F3c.csv,limit,Maximum annual curtailed share,fraction
+private/reconstructed/results/F3c.csv,floor_MW,Minimum generation on the main grid,MW
+private/reconstructed/results/F3c.csv,k,Storage energy per installed PV power,kWh/kW
+private/reconstructed/results/F3c.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+private/reconstructed/results/F3c.csv,spill,Curtailed share at hosting capacity,fraction
+private/reconstructed/results/F3c.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+private/reconstructed/results/F3c.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/reconstructed/results/F3d.csv,case,Dispatch case or observed series,category
+private/reconstructed/results/F3d.csv,fraction,Installed share of total rooftop capacity,fraction
+private/reconstructed/results/F3d.csv,direct_MWh,PV used directly,MWh
+private/reconstructed/results/F3d.csv,sent_MWh,PV supplied by storage,MWh
+private/reconstructed/results/F3d.csv,spill_MWh,PV curtailed,MWh
+private/reconstructed/results/F3d.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/F3d.csv,loss_MWh,Storage losses,MWh
+private/reconstructed/results/F3d.csv,final_MWh,End-of-year storage content,MWh
+private/reconstructed/results/F3d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F3d.csv,direct_pct,PV used directly relative to annual demand,percent
+private/reconstructed/results/F3d.csv,sent_pct,PV supplied by storage relative to annual demand,percent
+private/reconstructed/results/F3d.csv,spill_pct,PV curtailed relative to annual demand,percent
+private/reconstructed/results/F3d.csv,generation_pct,PV generation before curtailment relative to annual demand,percent
+private/reconstructed/results/F3d.csv,loss_pct,Storage losses relative to annual demand,percent
+private/reconstructed/results/F3d.csv,final_pct,End-of-year storage content relative to annual demand,percent
+private/reconstructed/results/F4a.csv,ssp,Japanese shared socioeconomic pathway,category
+private/reconstructed/results/F4a.csv,year,Projection year or calendar year of irradiation month,year
+private/reconstructed/results/F4a.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/F4a.csv,population,Scenario population,people
+private/reconstructed/results/F4a.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F4a.csv,base_population,Population in 2025 for the same pathway,people
+private/reconstructed/results/F4a.csv,population_ratio,Population divided by 2025 population,fraction
+private/reconstructed/results/F4a.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/F4a.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/F4a.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/F4a.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+private/reconstructed/results/F4a.csv,changed,Class differs from the 2025 class,boolean
+private/reconstructed/results/F4bc.csv,grid,Isolated electricity system,category
+private/reconstructed/results/F4bc.csv,year,Projection year or calendar year of irradiation month,year
+private/reconstructed/results/F4bc.csv,R_SSP2,Annual self-sufficiency under SSP2,percent
+private/reconstructed/results/F4bc.csv,R_min,Annual self-sufficiency lowest among five pathways,percent
+private/reconstructed/results/F4bc.csv,R_max,Annual self-sufficiency highest among five pathways,percent
+private/reconstructed/results/F4bc.csv,cur_SSP2,Annual curtailed share under SSP2,percent
+private/reconstructed/results/F4bc.csv,cur_min,Annual curtailed share lowest among five pathways,percent
+private/reconstructed/results/F4bc.csv,cur_max,Annual curtailed share highest among five pathways,percent
+private/reconstructed/results/F4bc.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+private/reconstructed/results/F5a.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/reconstructed/results/F5a.csv,capacity_MW_pct,Share of rooftop capacity,percent
+private/reconstructed/results/F5a.csv,buildings_pct,Share of buildings,percent
+private/reconstructed/results/F5b.csv,window,Local study area A or B,category
+private/reconstructed/results/F5b.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/reconstructed/results/F5b.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F5b.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F5b.csv,share_pct,"Capacity share within the inset, rounded in public data",percent
+private/reconstructed/results/F5b.csv,cum_pct,Cumulative share of capacity in parent group,percent
+private/reconstructed/results/F5c_blocks.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/reconstructed/results/F5c_blocks.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F5c_blocks.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F5c_blocks.csv,cumulative_count,Cumulative roof count through block,buildings
+private/reconstructed/results/F5c_blocks.csv,cumulative_MW,Cumulative capacity across blocks,MW
+private/reconstructed/results/F5c_full.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/reconstructed/results/F5c_full.csv,cum_MW,Cumulative PV capacity through this position,MW
+private/reconstructed/results/F5c_full.csv,position,One-based position in the capacity ranking,ordinal
+private/reconstructed/results/F5d.csv,type_name,Functional building class,category
+private/reconstructed/results/F5d.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/reconstructed/results/F5d.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F5d.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F5d.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/reconstructed/results/F5d.csv,cum_pct,Cumulative share of capacity in parent group,percent
+private/reconstructed/results/F5e.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/F5e.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/reconstructed/results/F5e.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/F5e.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/F5e.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/reconstructed/results/F5e.csv,cum_pct,Cumulative share of capacity in parent group,percent
+private/reconstructed/results/grid_balance.csv,grid,Isolated electricity system,category
+private/reconstructed/results/grid_balance.csv,weight,FY2024 sales fraction used for grid allocation,fraction
+private/reconstructed/results/grid_balance.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/grid_balance.csv,area_m2,Total building footprint,m2
+private/reconstructed/results/grid_balance.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/grid_balance.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/grid_balance.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/grid_balance.csv,mean_footprint_m2,Mean footprint area,m2
+private/reconstructed/results/grid_balance.csv,mean_annual_PV_MWh,Mean annual rooftop PV generation per building,MWh
+private/reconstructed/results/grid_balance.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/grid_projections.csv,grid,Isolated electricity system,category
+private/reconstructed/results/grid_projections.csv,ssp,Japanese shared socioeconomic pathway,category
+private/reconstructed/results/grid_projections.csv,year,Projection year or calendar year of irradiation month,year
+private/reconstructed/results/grid_projections.csv,population,Scenario population,people
+private/reconstructed/results/grid_projections.csv,base_population,Population in 2025 for the same pathway,people
+private/reconstructed/results/grid_projections.csv,population_ratio,Population divided by 2025 population,fraction
+private/reconstructed/results/grid_projections.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/grid_projections.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/grid_projections.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/grid_projections.csv,R_class,"Ascending class at breaks 0.5, 0.75, 1, 1.5 and 2",code
+private/reconstructed/results/grid_projections.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+private/reconstructed/results/grid_projections.csv,cur_pct,Annual curtailed share by pathway,percent
+private/reconstructed/results/grid_projections.csv,R_pct,Annual self-sufficiency by pathway,percent
+private/reconstructed/results/historical.csv,fy,Fiscal year starting in April,year
+private/reconstructed/results/historical.csv,regional_floor_MW,Fitted prefectural floor,MW
+private/reconstructed/results/historical.csv,regional_peak_MW,Prefectural peak load,MW
+private/reconstructed/results/historical.csv,floor_MW,Minimum generation on the main grid,MW
+private/reconstructed/results/historical.csv,scaled_MW,Fitted peak fraction applied to FY2025 main grid peak,MW
+private/reconstructed/results/municipal_layers.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/municipal_layers.csv,boundary_wkt,"Municipal polygon or multipolygon in EPSG 6683, WKT coordinates ordered easting and northing",m
+private/reconstructed/results/municipal_layers.csv,municipality,Municipality in Okinawa Prefecture,category
+private/reconstructed/results/municipal_layers.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/municipal_layers.csv,R_2025,Annual generation to demand in 2025 under SSP2,fraction
+private/reconstructed/results/municipal_layers.csv,R_2030,Annual generation to demand in 2030 under SSP2,fraction
+private/reconstructed/results/municipal_layers.csv,R_2040,Annual generation to demand in 2040 under SSP2,fraction
+private/reconstructed/results/municipal_layers.csv,R_2050,Annual generation to demand in 2050 under SSP2,fraction
+private/reconstructed/results/municipal_layers.csv,card,Included in the six municipality profiles,boolean
+private/reconstructed/results/S1.csv,grid,Isolated electricity system,category
+private/reconstructed/results/S1.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/S1.csv,area_m2,Total building footprint,m2
+private/reconstructed/results/S1.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/S1.csv,generation_MWh,PV generation before curtailment,MWh
+private/reconstructed/results/S1.csv,demand_MWh,Electricity demand,MWh
+private/reconstructed/results/S1.csv,R,Annual rooftop generation divided by annual electrical demand,fraction
+private/reconstructed/results/S1.csv,buildings_pct,Share of buildings,percent
+private/reconstructed/results/S1.csv,capacity_MW_pct,Share of rooftop capacity,percent
+private/reconstructed/results/S1.csv,demand_MWh_pct,Share of electricity demand,percent
+private/reconstructed/results/S2.csv,tier,"Ranked capacity group, 1 current, 2 lower floor, 3 storage, 4 remaining",code
+private/reconstructed/results/S2.csv,buildings,Aggregate count,buildings
+private/reconstructed/results/S2.csv,capacity_MW,Aggregate rated PV capacity. Blank denotes disclosure suppression,MW
+private/reconstructed/results/S2.csv,min_kW,Rounded lower group bound. Zero denotes less than 0.1,kW
+private/reconstructed/results/S2.csv,max_kW,Rounded upper group bound,kW
+private/reconstructed/results/S2.csv,military_count,Centroids inside the military land union,buildings
+private/reconstructed/results/S2.csv,military_MW,Capacity on military land,MW
+private/reconstructed/results/S2.csv,unseen_count,Retained outlines without a building visible in imagery,buildings
+private/reconstructed/results/S2.csv,unseen_MW,Capacity on outlines retained for image sensitivity,MW
+private/reconstructed/results/S2.csv,buildings_pct,Share of buildings,percent
+private/reconstructed/results/S2.csv,cum_buildings,Cumulative roof count through tier,buildings
+private/reconstructed/results/S2.csv,capacity_MW_pct,Share of rooftop capacity,percent
+private/reconstructed/results/S2.csv,cum_capacity_MW,Cumulative capacity across tiers,MW
+private/reconstructed/results/S2.csv,cum_pct,Cumulative share of capacity in parent group,percent
+private/reconstructed/results/S3.csv,row,One-based sensitivity row excluding the header,code
+private/reconstructed/results/S3.csv,value,"Sensitivity estimate, see row key in README",see unit
+private/reconstructed/results/S3.csv,unit,Unit of the reported quantity,category
+private/reconstructed/results/S4.csv,station,Ground observation site,category
+private/reconstructed/results/S4.csv,observed_kWh_m2,Observed FY2025 irradiation,kWh/m2/year
+private/reconstructed/results/S4.csv,satellite_kWh_m2,"Annual irradiance integral at the station cell, blank without the geographic raster",kWh/m2
+private/reconstructed/results/S4.csv,bias_pct,"Annual satellite excess relative to station observation, blank without the geographic raster",percent
+private/reconstructed/results/S4.csv,normal_kWh_m2,Annual irradiation normal for 1991-2020,kWh/m2/year
+private/reconstructed/results/S4.csv,anomaly_pct,Observed irradiation difference from normal,percent
+private/reconstructed/results/S5.csv,limit,Maximum annual curtailed share,fraction
+private/reconstructed/results/S5.csv,floor_MW,Minimum generation on the main grid,MW
+private/reconstructed/results/S5.csv,k,Storage energy per installed PV power,kWh/kW
+private/reconstructed/results/S5.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+private/reconstructed/results/S5.csv,spill,Curtailed share at hosting capacity,fraction
+private/reconstructed/results/S5.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+private/reconstructed/results/S5.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/reconstructed/results/S6.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+private/reconstructed/results/S6.csv,floor_MW,Minimum generation on the main grid,MW
+private/reconstructed/results/S6.csv,available_MWh,Prefectural PV before curtailment,MWh
+private/reconstructed/results/S6.csv,island_existing_MWh,Main grid existing PV before curtailment,MWh
+private/reconstructed/results/S6.csv,simulated_intervals,Simulated positive curtailment intervals,intervals
+private/reconstructed/results/S6.csv,observed_intervals,Recorded positive curtailment intervals,intervals
+private/reconstructed/results/S6.csv,common_intervals,Intervals with both recorded and simulated curtailment,intervals
+private/reconstructed/results/S6.csv,observed_days,Observed curtailment days,days
+private/reconstructed/results/S6.csv,common_days,Days with observed and simulated curtailment,days
+private/reconstructed/results/S6.csv,observed_GWh,Observed PV output after curtailment,GWh
+private/reconstructed/results/S6.csv,curtailed_MWh,Observed curtailed energy,MWh
+private/reconstructed/results/S6.csv,demand_GWh,Electricity demand,GWh
+private/reconstructed/results/S6.csv,equivalent_MW,Installed PV energy expressed as equivalent modeled rooftop capacity,MW
+private/reconstructed/results/S6.csv,yield_kWh_kW,Annual output per installed kW on the main grid,kWh/kW
+private/reconstructed/results/S6.csv,peak_MW,Main grid peak,MW
+private/reconstructed/results/S6.csv,reported_connection_MW,End of March connected PV,MW
+private/reconstructed/results/S6.csv,floor_base_MW,Reference policy floor,MW
+private/reconstructed/results/S6.csv,floor_low_MW,Reduced policy floor,MW
+private/reconstructed/results/S6.csv,floor_2022_MW,Equivalent main grid minimum from FY2022,MW
+private/reconstructed/results/S6.csv,floor_2023_MW,Equivalent main grid minimum from FY2023,MW
+private/reconstructed/results/S6.csv,floor_2024_MW,Equivalent main grid minimum from FY2024,MW
+private/reconstructed/results/S7.csv,method,"Available PV reconstruction, primary, nine listed events or extrapolation to all events",category
+private/reconstructed/results/S7.csv,floor_MW,Minimum generation on the main grid,MW
+private/reconstructed/results/S7.csv,k,Storage energy per installed PV power,kWh/kW
+private/reconstructed/results/S7.csv,hosting_MW,Maximum installed PV meeting the model criterion,MW
+private/reconstructed/results/S7.csv,additional_MW,Capacity that can be added with existing PV in place,MW
+private/reconstructed/results/S7.csv,full_spill,Curtailed share at full rooftop deployment,fraction
+private/reconstructed/results/S7.csv,share_pct,"Capacity share within the system, category, municipality or window",percent
+private/reconstructed/results/S7.csv,occupied_pct,Equivalent existing capacity divided by hosting capacity,percent
+private/reconstructed/results/S8.csv,grid,Isolated electricity system,category
+private/reconstructed/results/S8.csv,year,Projection year or calendar year of irradiation month,year
+private/reconstructed/results/S8.csv,R_SSP2,Annual self-sufficiency under SSP2,percent
+private/reconstructed/results/S8.csv,R_min,Annual self-sufficiency lowest among five pathways,percent
+private/reconstructed/results/S8.csv,R_max,Annual self-sufficiency highest among five pathways,percent
+private/reconstructed/results/S8.csv,cur_SSP2,Annual curtailed share under SSP2,percent
+private/reconstructed/results/S8.csv,cur_min,Annual curtailed share lowest among five pathways,percent
+private/reconstructed/results/S8.csv,cur_max,Annual curtailed share highest among five pathways,percent
+private/reconstructed/results/S8.csv,fixed_MW,Capacity fixed at the 2025 threshold,MW
+private/reconstructed/results/specific_yield.csv,jcode,Five-digit Japanese municipality code,code
+private/reconstructed/results/specific_yield.csv,roof_form,"F flat, G gable, H hip, C complex",category
+private/reconstructed/results/specific_yield.csv,scenario,Yield configuration,category
+private/reconstructed/results/specific_yield.csv,tilt_deg,Module inclination,degrees
+private/reconstructed/results/specific_yield.csv,azimuth_yield_factor,Roof orientation adjustment,fraction
+private/reconstructed/results/specific_yield.csv,annual_yield_pr0845_kwh_per_kw,Annual specific PV yield at a performance ratio of 0.845,kWh/kW

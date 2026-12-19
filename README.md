@@ -131,6 +131,6 @@ Credit NIES and ERTDF project 2-1805 via the [Japan SSP source page](https://ada
 
 The MIT license covers Python and JavaScript software. The study authors' own inputs, derived results, dictionary and documentation are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent rights are theirs. All external data and any protected portions of mixed tables remain subject to the terms in the inventory. The licensing of scripts does not extend to commercial maps, the utility archives, the original satellite product, or other third-party resources. See `LICENSE`.
 
-Long, Y., Zhou, Z., Gong, Y., Wang, R., Wang, N. and Yoshida, Y. (2026). *Grid hosting capacity limits rooftop photovoltaic deployment on the islands of Okinawa*. Research software and aggregate data. DOI to be added upon deposit.
+Long, Y., Zhou, Z., Gong, Y., Wang, R., Wang, N. and Yoshida, Y. (2026). *Grid hosting capacity limits rooftop photovoltaic deployment on the islands of Okinawa*. Research software and aggregate data. Available at https://github.com/zhouziyi-sketch/Okinawa_rooftop_PV_hosting_capacity.
 
 Contact Yin Long at longyinutokyo@gmail.com.
